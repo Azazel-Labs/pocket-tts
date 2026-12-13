@@ -8,6 +8,7 @@ mod download;
 mod logging;
 mod model;
 mod rng;
+mod sentencepiece;
 mod server;
 mod text;
 mod tokenizer;
